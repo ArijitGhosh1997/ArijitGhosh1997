@@ -32,8 +32,11 @@ Experienced in requirement analysis, test case design, defect investigation, API
 
 ## Featured Projects
 
+## Featured Projects
+
 | Project | Testing Focus |
 | --- | --- |
+| [Debt Collection SaaS Platform](https://github.com/ArijitGhosh1997/Debt-Collection-SaaS-Platform) | Functional testing, API validation, Database testing, AI communication and Regression testing |
 | [AI CRM Lead Management](https://github.com/ArijitGhosh1997/AiCrm_Lead_Management) | CRM workflows, AI chatbot and RAG response validation |
 | [Event Management Test Cases](https://github.com/ArijitGhosh1997/Event-Management-Test-Cases) | Functional testing, test case documentation and UI validation |
 
